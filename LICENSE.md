@@ -1,4 +1,4 @@
-
+PureVPN elite Extension: end-to-end-encryption & multi-device-support is the best PureVPN extension, featuring end-to-end-encryption and multi-device-support. Secure, fast, and
 
 
 
